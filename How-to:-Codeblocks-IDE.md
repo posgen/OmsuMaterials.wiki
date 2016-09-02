@@ -4,7 +4,7 @@
 
 ## Установка Codeblocks
 
-Для языков C/C++ одной из таких сред является Codeblocks. Это свободно распостраняемая среда, не требующая оплат или получения лицензий при её использовании. Основной сайт данной IDE <a target="_blank" href="http://www.codeblocks.org/">находится тут</a>. На нём находим кликаем по ссылке "Downloads", а затем по - "Download the binary release" (рис. 1).
+Для языков C/C++ одной из таких сред является Codeblocks. Это свободно распостраняемая среда, не требующая оплат или получения лицензий при её использовании. Основной сайт данной IDE  [находится тут](http://www.codeblocks.org). На нём находим кликаем по ссылке "Downloads", а затем по - "Download the binary release" (рис. 1).
 
 ![codeblocks: страница загрузки](https://github.com/posgen/OmsuMaterials/blob/master/2course/Programming/docs/images/codeblocks/codeblocks_install_win_1.png)
 <p align="center">Рис. 1 Страница загрузки Codeblocks IDE</p>
