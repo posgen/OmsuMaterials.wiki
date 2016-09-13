@@ -2,6 +2,8 @@
 
 * Установка [среды разработки Codeblocks](https://github.com/posgen/OmsuMaterials/wiki/How-to:-Codeblocks-IDE)
 
+* Об руссификации среды Codeblocks [хороший пост в ЖЖ](http://tervel.livejournal.com/6468.html)
+
 * Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
 
 ### Статьи
