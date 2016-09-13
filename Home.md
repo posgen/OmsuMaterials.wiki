@@ -1,5 +1,14 @@
+### Среды разработки
+
 * Установка [среды разработки Codeblocks](https://github.com/posgen/OmsuMaterials/wiki/How-to:-Codeblocks-IDE)
+
+* Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
+
+### Статьи
+
+* Интересующимся указателями и их использованием в C/C++ [следует заглянуть сюда](https://github.com/posgen/OmsuMaterials/wiki/Variables-and-ponters:-basic)
+
+### Примеры и/или справка по стандартной библиотеке C/C++
 
 * Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/Input-output-basics)
 
-* Интересующимся указателями и их использованием в C/C++ [следует заглянуть сюда](https://github.com/posgen/OmsuMaterials/wiki/Variables-and-ponters:-basic)
