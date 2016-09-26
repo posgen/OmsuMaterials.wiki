@@ -12,5 +12,7 @@
 
 ### Примеры и/или справка по стандартной библиотеке C/C++
 
+* Примеры использования [основных математических функций](https://github.com/posgen/OmsuMaterials/wiki/Math-library)
+
 * Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/Input-output-basics)
 
