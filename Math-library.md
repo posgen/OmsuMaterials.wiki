@@ -26,6 +26,9 @@
 ```c++
 double four_in_five_degree = pow(4, 5);
 double secret_rate = pow(1.25, 0.89);
+
+std::cout << "4 в 5-ой степени равно: " << four_in_five_degree << "\n";
+std::cout << "1.25 в степени 0.86 равно: " << secret_rate << "\n";
 ```
 
 ***
@@ -38,6 +41,8 @@ double secret_rate = pow(1.25, 0.89);
 ```c++
 double number = 4.556;
 double root_of_number = sqrt( number );
+
+std::cout << "квадрат " << number " равен: " << root_of_number << std::endl;
 ```
 
 ## Тригонометрические функции
@@ -148,4 +153,94 @@ double value = 0.8660254037844386;
 double result = ( atan(value) * 180 ) / PI;
 
 std::cout << "арктангенс от " << value << " равен " << result << " градусам" << std::endl;
+```
+
+## Гиперболические функции
+
+Математическое описание [можно вспомнить через Википедию](https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%B5%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8)
+
+***
+### double sinh(double val)
+
+##### Что делает?
+Вычисляет гиперболический синус от числа *val*.
+
+##### Пример
+```c++
+double value = 3.4568;
+double result = sinh( value );
+
+std::cout << "гиперболический синус от " << value << " равен " << result << "\n";
+```
+
+***
+### double cosh(double val)
+
+##### Что делает?
+Вычисляет гиперболический косинус от числа *val*.
+
+##### Пример
+```c++
+double value = 15.123;
+double result = cosh( value );
+
+std::cout << "гиперболический косинус от " << value << " равен " << result << "\n";
+```
+
+***
+### double tanh(double val)
+
+##### Что делает?
+Вычисляет гиперболический тангенс от числа *val*.
+
+##### Пример
+```c++
+double value = 0.568;
+double result = tanhh( value );
+
+std::cout << "гиперболический тангенс от " << value << " равен " << result << "\n";
+```
+
+Также определены три функции для [обратных гиперболических величин](https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D1%8B%D0%B5_%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8). В C++ использование этих функции требует от компилятора поддержки стандарта **C++11**.
+
+***
+### double asinh(double val)
+
+##### Что делает?
+Вычисляет ареасинус от числа *val*.
+
+##### Пример
+```c++
+double value = 3.4568;
+double result = аsinh( value );
+
+std::cout << "ареасинус от " << value << " равен " << result << "\n";
+```
+
+***
+### double acosh(double val)
+
+##### Что делает?
+Вычисляет ареасинус от числа *val*.
+
+##### Пример
+```c++
+double value = 3.4568;
+double result = аcosh( value );
+
+std::cout << "ареакосинус от " << value << " равен " << result << "\n";
+```
+
+***
+### double atanh(double val)
+
+##### Что делает?
+Вычисляет ареатангенс от числа *val*.
+
+##### Пример
+```c++
+double value = 3.4568;
+double result = аtanh( value );
+
+std::cout << "ареатангенс от " << value << " равен " << result << "\n";
 ```
