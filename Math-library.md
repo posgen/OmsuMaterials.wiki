@@ -16,6 +16,7 @@
 
 ## Степенные функции
 
+***
 ### double pow (double base, double exponent)
 
 ##### Что делает?
@@ -26,8 +27,8 @@
 double four_in_five_degree = pow(4, 5);
 double secret_rate = pow(1.25, 0.89);
 ```
-***
 
+***
 ### double sqrt(double num)
 
 ##### Что делает?
@@ -38,7 +39,6 @@ double secret_rate = pow(1.25, 0.89);
 double number = 4.556;
 double root_of_number = sqrt( number );
 ```
-***
 
 ## Тригонометрические функции
 
@@ -48,6 +48,7 @@ double root_of_number = sqrt( number );
 
 В обратной ситуации, при вычислении **арксинуса** от некоторого действительного числа, для того, чтобы узнать сколько градусов получилось, результат функции надо домножить на **180** и разделить на **PI**: **(value * 180) / PI**.
 
+***
 ### double sin(double val)
 
 ##### Что делает?
@@ -68,8 +69,8 @@ double result = sin( (angle * PI) / 180 );
 
 std::cout << "синус 30 градусов равен" << result << std::endl;
 ```
-***
 
+***
 ### double cos(double val)
 
 ##### Что делает?
@@ -84,8 +85,8 @@ double result = cos( (angle * PI) / 180 );
 
 std::cout << "косинус 30 градусов равен" << result << std::endl;
 ```
-***
 
+***
 ### double tan(double val)
 
 ##### Что делает?
@@ -98,10 +99,10 @@ const double PI = 3.14159265;
 double angle = 30;
 double result = tan( (angle * PI) / 180 );
 
-std::cout << "танденс 30 градусов равен" << result << std::endl;
+std::cout << "тангенс 30 градусов равен" << result << std::endl;
 ```
-***
 
+***
 ### double asin(double val)
 
 ##### Что делает?
@@ -116,8 +117,8 @@ double result = ( asin(value) * 180 ) / PI;
 
 std::cout << "арксинус от " << value << " равен " << result << " градусам" << std::endl;
 ```
-***
 
+***
 ### double acos(double val)
 
 ##### Что делает?
@@ -132,8 +133,8 @@ double result = ( acos(value) * 180 ) / PI;
 
 std::cout << "арккосинус от " << value << " равен " << result << " градусам" << std::endl;
 ```
-***
 
+***
 ### double atan(double val)
 
 ##### Что делает?
@@ -148,4 +149,3 @@ double result = ( atan(value) * 180 ) / PI;
 
 std::cout << "арктангенс от " << value << " равен " << result << " градусам" << std::endl;
 ```
-***
