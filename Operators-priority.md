@@ -148,7 +148,7 @@
 </tr>
 <tr>
 <td>
-<strong>delete<br>delete()</strong>
+<strong>delete<br>delete[]</strong>
 </td>
 <td>
 Возврат блока динамической памяти ОС (C++)
