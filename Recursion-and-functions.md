@@ -129,14 +129,8 @@ unsigned long long factorial_iter(unsigned int n)
 ```c++
 unsigned long long fibonachi_recursive(unsigned int n)
 {
-    if (n == 0) { // первое условие выхода из рекурсии
-        return 0;
-    }
-
-    if (n == 1) { // второе условие выхода из рекурсии. Никто
-                  // не обещал, что такое условие должно быть
-                  // единственным 
-        return 1;
+    if (n < 2) { // условие выхода из рекурсии
+        return n;
     }
 
     return fibonachi_recursive(n - 1) + fibonachi_recursive(n - 2);
@@ -147,12 +141,8 @@ unsigned long long fibonachi_recursive(unsigned int n)
 ```c++
 unsigned long long fibonachi_iter(unsigned int n)
 {
-    if (n == 0) {
-        return 0;
-    }
-
-    if (n == 1) { 
-        return 1;
+    if (n < 2) {
+        return n;
     }
 
     unsigned long long prev = 1, cur = 1, tmp;
