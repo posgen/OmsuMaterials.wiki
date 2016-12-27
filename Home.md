@@ -20,5 +20,5 @@
 
 * [Приоритет операторов](https://github.com/posgen/OmsuMaterials/wiki/Operators-priority) в C++
 
-* Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/Input-output-basics)
+* Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/File-input-output)
 
