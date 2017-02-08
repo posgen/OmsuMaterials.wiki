@@ -84,3 +84,42 @@ if (i > 50) {
   cout << i / 2;
 }
 ```
+
+#### Именование переменных
+
+Переменные именуются в нижнем регистре, слова разделяются символом подчёркивания.
+```c++
+double first_energy;
+int first_term, second_term;
+int magic_rate;
+```
+
+#### Именование констант
+
+Константы именуются в верхнем регистре через символ подчёркивания.
+```c++
+const size_t MAX_LENGTH = 100;
+const size_t LINEAR_SIZE = 68;
+
+const int MIN_ITERATIONS = 5;
+```
+
+#### Оформление функций
+
+Функции именуются в нижнем регистре, слова разделяются символом подчёркивания.
+```c++
+long long my_factorial(unsigned n);
+```
+
+Скобка, окрывающая тело функции, переносится на строку, следующую за её именем:
+```c++
+long long my_factorial(unsigned n)
+{
+  long long sum = 1;
+  for (unsigned i = 2; i < n; ++i) {
+    sum *= i;
+  }
+
+  return sum;
+}
+```
