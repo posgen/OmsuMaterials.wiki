@@ -8,6 +8,8 @@
 
 ### Статьи
 
+* [Правила оформления кода программ](https://github.com/posgen/OmsuMaterials/wiki/Sources-stylization) для студентов ОмГУ
+
 * [Как управлять выводом](https://github.com/posgen/OmsuMaterials/wiki/Format-output) значений на экран?
 
 * Интересующимся указателями и их использованием в C/C++ [следует заглянуть сюда](https://github.com/posgen/OmsuMaterials/wiki/Variables-and-ponters:-basic)
