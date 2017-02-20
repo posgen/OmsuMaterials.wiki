@@ -41,7 +41,7 @@ _Стоит отметить_, что в примерах выше значен�
 ***
 Все объекты (ака переменные) трёх указанных классов имеют следующие логические методы для проверки своего состояния:
 
-### (1) bool is_open();<br/>(2) bool bad() const;<br/>(3) bool fail() const;<br/>(4) bool eof() const;
+### (1) stream_var.bool is_open();<br/>(2) stream_var.bool bad() const;<br/>(3) bool stream_var.fail() const;<br/>(4) bool stream_var.eof() const;
 
 ##### Что делает? 
 
@@ -311,7 +311,7 @@ out_file.write(str, 10);
 ```
 
 ***
-### (1) ostream& stream_var.seekp(streampos pos)<br/>(2) ostream& seekp(streamoff off, ios_base::seekdir way)
+### (1) ostream& stream_var.seekp(streampos pos)<br/>(2) ostream& stream_var.seekp(streamoff off, ios_base::seekdir way)
 
 ##### Что делает?
 
