@@ -194,6 +194,28 @@ if (sym1 == sym2) {
 ```
 
 ***
+### int peek()
+
+##### Что делает?
+
+Возращает следующий символ (приведённый к типу int) из потока, не меняя в нём позицию чтения. То есть, после вызова этой функции, следующая операция чтения прочитает тот же самый символ.
+
+##### Пример
+
+```c++
+#include <cctype>
+...
+ifstream in_file("test.txt");
+
+int sym = in_file.peek();
+
+if ( isdigit(sym) ) {
+  int num;
+  in_file >> num;
+}
+```
+
+***
 ### (1) istream& seekg(streampos pos)<br/>(2) istream& seekg(streamoff off, ios_base::seekdir way)
 
 ##### Что делает?
@@ -226,35 +248,13 @@ in_file.seekg (-10, in_file.end);
 ##### Пример
 
 ```c++
-ifstream in_file("test.txt");
+ifstream in_file("test.txt", ios_base::binary);
 
 // так можно вычислить длину файла
 in_file.seekg (0, in_file.end); // устанавливаем текущую позицию потока в конец файла
 long length = in_file.tellg();  // получаем размер  
 in_file.seekg (0, in_file.beg); // возращаем позицию потока в начало файла
 // можно начинать чтение из потока, зная точный размер входных данных
-```
-
-***
-### int peek()
-
-##### Что делает?
-
-Возращает следующий символ (приведённый к типу int) из потока, не меняя в нём позицию чтения. То есть, после вызова этой функции, следующая операция чтения прочитает тот же самый символ.
-
-##### Пример
-
-```c++
-#include <cctype>
-...
-ifstream in_file("test.txt");
-
-int sym = in_file.peek();
-
-if ( isdigit(sym) ) {
-  int num;
-  in_file >> num;
-}
 ```
 
 # Вывод в файл
