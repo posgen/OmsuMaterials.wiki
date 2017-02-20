@@ -290,7 +290,10 @@ std::string staff_person_name;
 
 ifstream in_file("config_file.dat");
 if ( in_file.is_open() ) {
+  // Пропускаем заданное количество символов до
+  // первого символа '>'
   in_file.ignore(PASS_COUNT, VALUE_DELIM);
+  // Считываем ожидаемое значение (целое число в данном случае)
   in_file >> particles_count;
 
   in_file.ignore(PASS_COUNT, VALUE_DELIM);
