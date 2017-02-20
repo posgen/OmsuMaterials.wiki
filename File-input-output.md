@@ -65,14 +65,15 @@ if ( in_file.is_open() ) {
 
 Далее приводятся основные функции для файловых операций чтения/записи. Каждая функция описывается в формате:
 
-**<возращаемое значение> <имя функции>(<список аргументов>)**
+**<возращаемое значение> stream_var.<имя метода>(<список аргументов>)**
+, где **stream_var** - переменная соответствующего потокового класса (**ifstream** или **ofstream**).
 
 В тоже время, большинство приведённых методов применимо к стандартным потокам ввода вывода на консоль - *cout* и *cin*.
 
 # Чтение из файла
 
 ***
-### istream& operator>>(type& value)
+### istream& stream_var.operator>>(type& value)
 
 ##### Что делает? 
 
@@ -96,7 +97,7 @@ in_file >> inum1 >> inum2;
 ```
 
 ***
-### (1) int get(); (2) get(char& sym);<br/>(3) get (char *s, streamsize n);<br/>(4) get (char *s, streamsize n, char delim);
+### (1) int stream_var.get(); (2) stream_var.get(char& sym);<br/>(3) stream_var.get (char *s, streamsize n);<br/>(4) stream_var.get (char *s, streamsize n, char delim);
 
 ##### Что делает?
 
@@ -127,7 +128,7 @@ in_file.get(sym);
 ```
 
 ***
-### (1) istream& getline(char *s, streamsize n)<br/>(2) istream& getline(char *s, streamsize n, char delim )
+### (1) istream& stream_var.getline(char *s, streamsize n)<br/>(2) istream& stream_var.getline(char *s, streamsize n, char delim )
 
 ##### Что делает?
 
@@ -151,7 +152,7 @@ in_file.getline(buffer, 30);
 ```
 
 ***
-### istream& read(char *s, streamsize n);
+### istream& stream_var.read(char *s, streamsize n);
 
 ##### Что делает?
 
@@ -170,7 +171,7 @@ buffer[30] = '\0';
 ```
 
 ***
-### istream& unget()
+### istream& stream_var.unget()
 
 ##### Что делает?
 
@@ -194,7 +195,7 @@ if (sym1 == sym2) {
 ```
 
 ***
-### int peek()
+### int stream_var.peek()
 
 ##### Что делает?
 
@@ -216,7 +217,7 @@ if ( isdigit(sym) ) {
 ```
 
 ***
-### (1) istream& seekg(streampos pos)<br/>(2) istream& seekg(streamoff off, ios_base::seekdir way)
+### (1) istream& stream_var.seekg(streampos pos)<br/>(2) istream& stream_var.seekg(streamoff off, ios_base::seekdir way)
 
 ##### Что делает?
 
@@ -239,7 +240,7 @@ in_file.seekg (-10, in_file.end);
 ```
 
 ***
-### streampos tellg()
+### streampos stream_var.tellg()
 
 ##### Что делает?
 
@@ -260,7 +261,7 @@ in_file.seekg (0, in_file.beg); // возращаем позицию поток�
 # Вывод в файл
 
 ***
-### ostream& operator<<(type& value)
+### ostream& stream_var.operator<<(type& value)
 
 ##### Что делает? 
 
@@ -277,7 +278,7 @@ out_file << num;
 ```
 
 ***
-### ostream& put(char c)
+### ostream& stream_var.put(char c)
 
 ##### Что делает? 
 
@@ -292,7 +293,7 @@ out_file.put(sym1);
 ```
 
 ***
-### ostream& write(const char *s, streamsize n)
+### ostream& stream_var.write(const char *s, streamsize n)
 
 ##### Что делает? 
 
@@ -310,7 +311,7 @@ out_file.write(str, 10);
 ```
 
 ***
-### (1) ostream& seekp(streampos pos)<br/>(2) ostream& seekp(streamoff off, ios_base::seekdir way)
+### (1) ostream& stream_var.seekp(streampos pos)<br/>(2) ostream& seekp(streamoff off, ios_base::seekdir way)
 
 ##### Что делает?
 
@@ -335,7 +336,7 @@ out_file.seekg (40, out_file.beg);
 ```
 
 ***
-### streampos tellp()
+### streampos stream_var.tellp()
 
 ##### Что делает?
 
@@ -353,7 +354,7 @@ long current_position = out_file.tellp();
 ```
 
 ***
-### ostream& flush()
+### ostream& stream_var.flush()
 
 ##### Что делает?
 
