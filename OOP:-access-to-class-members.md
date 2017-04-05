@@ -262,7 +262,7 @@ Vector v1{FOUR_DIMENSION}, v2{TEN_DIMENSION}, v3{FOUR_DIMENSION};
 for (size_t i = 0; i < FOUR_DIMENSION; ++i) {
   // установка значения конкретной координаты
   v1.set_coord(i, 10.0 * (i + 1)); // 10.0, 20.0, ...
-  v2.set_coord(i, -5.0 + i * i);   // -5.0, -4.0, -1.0, ...
+  v3.set_coord(i, -5.0 + i * i);   // -5.0, -4.0, -1.0, ...
 }
 
 /*
@@ -275,7 +275,7 @@ v1.add_other(v2);
 // Выводим значения координат из v1 для проверки 
 // того, что они не поменялись
 std::cout << "\nКоординаты вектора v1: ";
-for (size_t i = 0; i < four_dimension; ++i) {
+for (size_t i = 0; i < FOUR_DIMENSION; ++i) {
   std::cout << v1.get_coord(i) << ' ';
 }
 
@@ -288,7 +288,7 @@ v1.add_other(v3);
 
 // А тут уже значения будут отличны от исходных
 std::cout << "\nКоординаты вектора v1: ";
-for (size_t i = 0; i < four_dimension; ++i) {
+for (size_t i = 0; i < FOUR_DIMENSION; ++i) {
   std::cout << v1.get_coord(i) << ' ';
 }
 ```
