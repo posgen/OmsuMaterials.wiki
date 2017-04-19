@@ -143,7 +143,7 @@ Person p1{28, "Е. И. Фамильевский"};
   обращаемся к public-методам.
 */
 p1.about();
-p2.increment_age();
+p1.increment_age();
 p1.about();
 
 /*
@@ -230,7 +230,7 @@ public:
     И именно он и будет доступен для производного
     класса
   */
-  using Person::Person
+  using Person::Person;
 
   void add_passed_courses(string extra_courses)
   {
@@ -458,6 +458,189 @@ e1.about();
 
 ***
 
-Следующая часть [доступна тут](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2).
+Следующая часть [доступна тут](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2). Ниже последний листинг соджерит все написанные классы и примеры для работы с ним в виде готовой программы. Копируем, проверяем, изменяем.
+```c++
+/* 
+  Определяем производный класс. Для этого после названия класса
+  следует добавить *двоеточие* и указать базовый класс совместно с
+  модификатором доступа *public*.
+*/
+#include <iostream>
+
+using namespace std;
+
+// Определяем базовый класс
+class Person
+{
+public:
+  /*
+    Конструктор для создания объектов класса
+    Аргументы:
+      *age_*  - возраст
+      *name_* - имя
+  */
+  Person(unsigned age_, string name_) : age{age_}, name{name_}
+  {}
+
+
+  /*
+    Получить возраст.
+  */
+  unsigned get_age()
+  {
+    return age;
+  }
+
+  /*
+    Увеличить возраст на единицу.
+  */
+  void increment_age()
+  {
+    ++age;
+  }
+
+
+  /*
+    Получить имя человека
+  */
+  string get_name()
+  {
+    return name;
+  }
+
+  /*
+    Напечатать информацию о себе.
+  */
+  void about()
+  {
+    cout << "[Person] меня звать: " << name
+         << "\n         возраст: " << age << " лет\n";    
+  }
+
+// Поменали *private* на *protected*
+protected:
+  unsigned age;
+  string   name;
+};
+
+/* 
+  Определяем производный класс. Для этого после названия класса
+  следует добавить *двоеточие* и указать базовый класс совместно с
+  модификатором доступа *public*.
+*/
+class Teacher : public Person
+{
+public:
+  /*
+    Конструктор для создания объектов класса
+    Аргументы:
+      *age_*     - возраст
+      *name_*    - имя
+      *courses_* - читаемые курсы
+    
+    Конструктор *производного класса* получает возможность
+    явно вызывать конструктор *базового класса*. Ниже
+    используем её при вызове Person(...).
+  */
+  Teacher(unsigned age_, string name_, string courses_) : 
+                            Person{age_, name_}, courses{courses_}
+  {}
+
+  void add_courses(string extra_courses)
+  {
+    courses += extra_courses;
+  }
+
+  /*
+    Метод, внутри которого идёт обращение к полю
+    *name* из базового класса
+  */
+  void greeting_to_students()
+  {
+    // Прямой доступ к name теперь не запрещён
+    cout << "Меня зовут " << name
+         << "\nЧитаю следующие курсы: " << courses
+         << '\n';
+  }
+
+private:
+  // Читаемые курсы
+  string courses;
+};
+
+class Student : public Person
+{
+public:
+  /*
+    Вместо определения конструктора Student,
+    с помощью *using* делаем доступными все
+    конструктора из базового класса *Person*. 
+    Согласно листингу 1 - у нас определён только 
+    один конструктор - с двумя аргументами.
+    И именно он и будет доступен для производного
+    класса
+  */
+  using Person::Person;
+
+  void add_passed_courses(string extra_courses)
+  {
+    passed_courses += extra_courses;
+  }
+
+private:
+  // Пройденные курсы
+  string passed_courses;
+};
+
+int main()
+{
+  /*
+    Использование конструктора: устанавлиаем
+    поля *age* и *name* для объекта класса *Person*
+  */
+  Person p1{28, "Е. И. Фамильевский"};
+
+  /*
+    Здесь всё стандартно: для объекта класса *Person*
+    обращаемся к public-методам.
+  */
+  p1.about();
+  p1.increment_age();
+  p1.about();
+
+  /*
+    Использование конструктора: устанавлиаем
+    поля *age*, *name* и *courses* для объекта
+    класса *Teacher*.
+  */
+  Teacher t1{44, "А. С. Фамильевский", "Линейная алгебра; Геометрия;"};
+
+  // Ок, вызвали метод класса *Teacher*
+  t1.add_courses(" Математический анализ");
+
+  /*
+    Польза наследования: вызываем методы
+    из класса *Person* для объекта, имеющего
+    тип данных - *Teacher*
+  */
+  t1.about();
+  t1.increment_age();
+  cout << "Новый возраст: " << t1.get_age() << '\n';
+
+  // Вот он - конструктор из *Person*
+  // с двумя аргументами
+  Student s1{17, "И.И. Фамильевский"};
+  s1.about();
+
+  Teacher t2{45, "Л.Д. Фамильевский", "общая физика, теория вероятностей"};
+
+  // Как раньше: использование метода из базового класса
+  t2.about();
+
+  // Использование добавленного метода
+  t2.greeting_to_students();
+}
+```
+
 
 
