@@ -641,6 +641,3 @@ int main()
   t2.greeting_to_students();
 }
 ```
-
-
-
