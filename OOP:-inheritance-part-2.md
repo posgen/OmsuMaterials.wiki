@@ -451,3 +451,203 @@ p_b->method2('%', 89);
 
 Следующие детали наследования [доступны здесь](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-3), а ниже полный листинг изменений в виде готовой программы.
 
+```c++
+#include <iostream>
+
+using namespace std;
+
+// Определяем базовый класс
+class Person
+{
+public:
+  /*
+    Конструктор для создания объектов класса
+    Аргументы:
+      *age_*  - возраст
+      *name_* - имя
+  */
+  Person(unsigned age_, string name_) : age{age_}, name{name_}
+  {}
+
+
+  /*
+    Получить возраст.
+  */
+  unsigned get_age()
+  {
+    return age;
+  }
+
+  /*
+    Увеличить возраст на единицу.
+  */
+  void increment_age()
+  {
+    ++age;
+  }
+
+
+  /*
+    Получить имя человека
+  */
+  string get_name()
+  {
+    return name;
+  }
+
+  /*
+    Напечатать информацию о себе.
+    Добавляем ключевое слово *virtual*
+    к методу
+  */
+  virtual void about()
+  {
+    cout << "[Person] меня звать: " << name
+         << "\n         возраст: " << age << " лет\n";    
+  }
+
+// Поменали *private* на *protected*
+protected:
+  unsigned age;
+  string   name;
+};
+
+/* 
+  Определяем производный класс. Для этого после названия класса
+  следует добавить *двоеточие* и указать базовый класс совместно с
+  модификатором доступа *public*.
+*/
+class Teacher : public Person
+{
+public:
+  /*
+    Конструктор для создания объектов класса
+    Аргументы:
+      *age_*     - возраст
+      *name_*    - имя
+      *courses_* - читаемые курсы
+    
+    Конструктор *производного класса* получает возможность
+    явно вызывать конструктор *базового класса*. Ниже
+    используем её при вызове Person(...).
+  */
+  Teacher(unsigned age_, string name_, string courses_) : 
+                            Person{age_, name_}, courses{courses_}
+  {}
+
+  void add_courses(string extra_courses)
+  {
+    courses += extra_courses;
+  }
+
+  /*
+    Метод, внутри которого идёт обращение к полю
+    *name* из базового класса
+  */
+  void greeting_to_students()
+  {
+    // Прямой доступ к name теперь не запрещён
+    cout << "Меня зовут " << name
+         << "\nЧитаю следующие курсы: " << courses
+         << '\n';
+  }
+
+  virtual void about()
+  {
+    /*
+      Сделаем ход конём: поскольку
+      поля *age* и *name* - объявлены с
+      модификатором *protected*, поменяем
+      в выводе информации "[Person]" на
+      "[Teacher]". В дальнейшем легче будет
+      отслеживать изменения.
+    */
+    cout << "[Teacher] меня звать: " << name
+         << "\n         возраст: " << age << " лет\n"; 
+    cout << "\n         мои курсы: " << courses << '\n';
+  }
+
+private:
+  // Читаемые курсы
+  string courses;
+};
+
+class Student : public Person
+{
+public:
+  /*
+    Вместо определения конструктора Student,
+    с помощью *using* делаем доступными все
+    конструктора из базового класса *Person*. 
+    Согласно листингу 1 - у нас определён только 
+    один конструктор - с двумя аргументами.
+    И именно он и будет доступен для производного
+    класса
+  */
+  using Person::Person;
+
+  void add_passed_courses(string extra_courses)
+  {
+    passed_courses += extra_courses;
+  }
+
+private:
+  // Пройденные курсы
+  string passed_courses;
+};
+
+/*
+  Тройка функций для демонстрации механизма виртуальных методов
+*/
+void about_by_value(Person p)
+{
+  p.about();
+}
+
+void about_by_ref(Person& p)
+{
+  p.about();
+}
+
+void about_by_pointer(Person *p)
+{
+  if (p != nullptr) {
+    p->about();
+  }
+}
+
+int main()
+{
+  Person p3{28, "Е. И. Фамильевский"};
+  /* 
+    Для объекта класса *Person* сделаем вызова 
+    только одного варианта из трёх. Поскольку 
+    тип совпадает - осталные вызовы тривиальны.
+  */
+  about_by_ref(p3);
+  
+  Teacher t3{38, "В. В. Фамильевский", "Механика, Квантовая теория"}
+  // Первый вызов
+  cout << "\n\nПередача объекта Teacher по значению:\n";
+  about_by_value(t3);
+
+  // Второй вызов
+  cout << "\nПередача объекта Teacher по ссылке:\n";
+  about_by_ref(t3);
+
+  // Третий вызов
+  cout << "\nПередача объекта Teacher в качестве указателя:\n";
+  about_by_pointer(&t3);
+
+  Student s3{17, "И.И. Фамильевский"};
+  /*
+    И тоже самое для объекта класса *Student*
+  */
+  cout << "\n\nПередача объекта Student по значению:\n";
+  about_by_value(s3);
+  cout << "\nПередача объекта Student по ссылке:\n";
+  about_by_ref(s3);
+  cout << "\nПередача объекта Student в качестве указателя:\n";
+  about_by_pointer(&s3);
+}
+```
