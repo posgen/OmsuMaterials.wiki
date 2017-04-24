@@ -16,6 +16,11 @@
 
 * Базовые сведения по [рекурсии](https://github.com/posgen/OmsuMaterials/wiki/Recursion-and-functions)
 
+* Несколько статей, касающихся объектно-ориентированного программирования для C++:
+  * Для разминки, [дружественные функции и классы](https://github.com/posgen/OmsuMaterials/wiki/OOP:-access-to-class-members) готовы рассказать о себе
+  * Начинаем разбираться с наследованием: [как унаследовать класс, что передаётся, что остаётся скрытым](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-1).
+  * Наследование: [виртуальный метод - что за зверь](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2)?
+
 ### Примеры и/или справка по стандартной библиотеке C/C++
 
 * Справка по [основным математическим функциям](https://github.com/posgen/OmsuMaterials/wiki/Math-library)
