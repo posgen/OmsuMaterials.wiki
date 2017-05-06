@@ -2,4 +2,4 @@
 
 ### !(в разработке, не окончательная версия)!
 
-[<b>Предыдущая часть</b>](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-1) обязательна к ознакомлению.
+[<b>Предыдущая часть</b>](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2) обязательна к ознакомлению.
