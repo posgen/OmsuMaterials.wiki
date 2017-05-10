@@ -20,7 +20,7 @@
   * Для разминки, дружественные функции и классы [готовы рассказать о себе](https://github.com/posgen/OmsuMaterials/wiki/OOP:-access-to-class-members)
   * Начинаем разбираться с наследованием: [как унаследовать класс, что передаётся, что остаётся скрытым](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-1)
   * Наследование: [виртуальный метод - что за зверь](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2)?
-  * Наследование: [дополнительные детали](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-3)
+  * Наследование: [как запретить создавать объекты класса](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-3)?
 
 ### Примеры и/или справка по стандартной библиотеке C/C++
 
