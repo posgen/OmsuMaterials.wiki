@@ -350,6 +350,8 @@ private:
 Три класса, с разными закрытыми полями, между собой ничем не связанные. Тем не менее, все они являются производными от класса **Loggable**. Осталось только привести пример использования - пробуем, смотрим на результат, меняем по желанию.
 
 ```c++
+#include <sstream>
+
 Example1 ex1{3, 4.55};
 Example2 ex2{"Очень, чрезвычайно, важная информация"};
 Example3 ex3{18};
@@ -366,14 +368,12 @@ log_to(log_file, ex2);
 log_to(log_file, ex3);
 
 // И даже в строковый поток
-#include <sstream>
+std::ostringstream oss;
+log_to(oss, ex1);
+log_to(oss, ex2);
+log_to(oss, ex3);
 
-std::ostringstream out_str;
-log_to(out_str, ex1);
-log_to(out_str, ex2);
-log_to(out_str, ex3);
-
-std::string log_content = out_str.str();
+std::string log_content = oss.str();
 ```
 
 ## override-методы
