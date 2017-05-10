@@ -372,7 +372,7 @@ std::ostringstream oss;
 log_to(oss, ex1);
 log_to(oss, ex2);
 log_to(oss, ex3);
-
+// Запихиваем сожержимое потока в строку
 std::string log_content = oss.str();
 ```
 
