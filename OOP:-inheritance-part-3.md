@@ -258,14 +258,14 @@ assume2(&hm1);
 class Loggable
 {
 public:
-  virtual void log_my_state(ostream&) const = 0;
+  virtual void log_my_state(ostream&) = 0;
 };
 ```
 <p align="center">Листинг 8. Абстрактный класс с методом для логгирования своего состояния</p>
 Определили простой класс с одним чисто виртуальным методом. Он принимает аргументом ссылку на поток, в который будет происходить логгирование внутреннего состояния других классов. Теперь общая функция для выполнения записи:
 
 ```c++
-void log_to(ostream& out, const Loggable& obj)
+void log_to(ostream& out, Loggable& obj)
 {
   obj.log_my_state(out);
 }
@@ -282,7 +282,7 @@ public:
   {}
 
   // В лог отправляется некоторое текстовое представление
-  virtual void log_my_state(ostream& out) const
+  virtual void log_my_state(ostream& out)
   {
     // Вывод некоторой информации
     out << "[["
@@ -303,7 +303,7 @@ public:
   {}
 
   
-  virtual void log_my_state(ostream& out) const
+  virtual void log_my_state(ostream& out)
   {
     // В качестве внутреннего представления данного
     // класса выводится строка в стиле C
@@ -332,20 +332,18 @@ public:
     delete[] arr;
   }
 
-  virtual void log_my_state(ostream& out) const
+  virtual void log_my_state(ostream& out)
   {
     /* 
       Для лога выводим размер массива и сам массив побайтово.
-      Для приведения типов используется оператор из C++ вместо
-      C-ного (char *)
     */
-    out.write( static_cast<char*>(&arr_size), sizeof(unsigned) );
-    out.write( static_cast<char*>(arr), arr_size * sizeof(int) );
+    out.write( (char *) &arr_size, sizeof(unsigned) );
+    out.write( (char*) arr, arr_size * sizeof(int) );
   }
 
 private:
-  int *arr;
   unsigned arr_size;
+  int *arr;
 };
 ```
 <p align="center">Листинг 10. Производные классы от <b>Loggable</b></p>
