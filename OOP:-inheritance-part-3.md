@@ -540,9 +540,9 @@ MIDerived2 mid2;
 
 // Но можно и явно попросить!
 // Выведет на консоль число 5
-std::cout << mid2.MIBase3.get_value() << "\n";
+std::cout << mid2.MIBase3::get_value() << "\n";
 
 // Выведет на консоль число 88. 
 // Синтаксис странноват, зато работает.
-std::cout << mid2.MIBase4.get_value() << "\n";
+std::cout << mid2.MIBase4::get_value() << "\n";
 ```
