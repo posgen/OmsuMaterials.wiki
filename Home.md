@@ -8,7 +8,7 @@
 
 ### Статьи
 
-* Как напечатать (и ввести) [русский текст](https://github.com/posgen/OmsuMaterials/wiki/Rus-letters-win) в командной строке ОС Windows?
+* Как напечатать (и ввести) [русский текст в командной строке ОС Windows](https://github.com/posgen/OmsuMaterials/wiki/Rus-letters-win)?
 
 * [Правила оформления кода программ](https://github.com/posgen/OmsuMaterials/wiki/Sources-stylization) для студентов ОмГУ
 
