@@ -263,7 +263,7 @@ int main(void)
 </tr>
 
 <tr>
-<td colspan="2" align="center"><i>ширина вывода</i></td>
+<td colspan="3" align="center"><i>ширина вывода</i></td>
 </tr>
 
 <tr>
@@ -281,11 +281,11 @@ int main(void)
 </tr>
 
 <tr>
-<td colspan="2"></td>
+<td colspan="3"></td>
 </tr>
 
 <tr>
-<td colspan="2" align="center">.<i>точность</i></td>
+<td colspan="3" align="center">.<i>точность</i></td>
 </tr>
 
 <tr>
@@ -309,7 +309,7 @@ int main(void)
 </tr>
 
 <tr>
-<td colspan="2"></td>
+<td colspan="3"></td>
 </tr>
 
 </tbody>
