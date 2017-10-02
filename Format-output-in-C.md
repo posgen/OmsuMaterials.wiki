@@ -83,7 +83,7 @@ int main(void)
 <tr>
 <td>3</td>
 <td><strong>%lld</strong></td>
-<td>Тип <strong>long long</strong></td>
+<td>Ещё более длинное целое со знаком: <strong>long long</strong></td>
 <td align="center">3275487495332232</td>
 </tr>
 
