@@ -42,7 +42,7 @@ int main(void)
 int main(void)
 {
   double some_number = 34.82983;
-  printf("Наше значение равно: %lf", some_number);
+  printf("Наше значение равно: %f", some_number);
   // Выведет на консоль строку: "Наше значение равно: 34.829830"
 }
 ```
@@ -62,22 +62,99 @@ int main(void)
 <th></th>
 <th>Спецификатор</th>
 <th>Значения каких типов ожидает</th>
-<th>Как выводит значение в текстовый вид</th>
+<th>Пример значения в виде текста</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td><strong>%d</strong>, <strong>%i</strong></td>
-<td>Целое число со знаком: <strong>short</strong>, <strong>int</strong></td>
+<td>Целое число со знаком: <strong>short</strong>, <strong>int</strong>. Сами спецификаторы ничем не различаются, отображают всё одинакого</td>
 <td align="center">178</td>
 </tr>
 
 <tr>
 <td>2</td>
 <td><strong>%ld</strong></td>
-<td>Целое число со знаком: <strong>long</strong></td>
-<td align="center">327495332232</td>
+<td>Длинное целое со знаком: <strong>long</strong></td>
+<td align="center">327492232</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td><strong>%lld</strong></td>
+<td>Тип <strong>long long</strong></td>
+<td align="center">3275487495332232</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td><strong>%o</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 8-ной системе исчисления</td>
+<td align="center">725</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td><strong>%lo</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td align="center">26732453</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td><strong>%llo</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td align="center">327547742232</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td><strong>%x</strong>, <strong>%X</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 16-ной системе исчисления. <strong>%x</strong> и <strong>%X</strong> различаются только регистром букв (a,b,c,d,e,f)</td>
+<td align="center">7ac, 13DF</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td><strong>%lx</strong>, <strong>%lX</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td align="center">245dd</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td><strong>%llx</strong>, <strong>%llX</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td align="center">ac327547F</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td><strong>%f</strong></td>
+<td>Действительное число: <strong>float</strong>, <strong>double</strong></td>
+<td align="center">23145.767632</td>
+</tr>
+
+<tr>
+<td>11</td>
+<td><strong>%Lf</strong></td>
+<td>Действительное число: <strong>long double</strong></td>
+<td align="center">267683145.767577</td>
+</tr>
+
+<tr>
+<td>12</td>
+<td><strong>%e</strong>, <strong>%E</strong></td>
+<td>Действительное число в научной нотации: <strong>float</strong>, <strong>double</strong>. Различаются только регистром буквы <strong>e</strong></td>
+<td align="center">4.577e3, 8.98E-5</td>
+</tr>
+
+<tr>
+<td>13</td>
+<td><strong>%Le</strong>, <strong>%LE</strong></td>
+<td>Действительное число в научной нотации: <strong>long double</strong></td>
+<td align="center">4.232442e450</td>
 </tr>
 
 </tbody>
