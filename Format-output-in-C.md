@@ -449,7 +449,7 @@ int main(void)
 <tr>
 <td>1</td>
 <td><strong>%i</strong>, <strong>%li</strong></td>
-<td>Целые числа: знаки <strong>+</strong>, <strong>-</strong> цифры.
+<td>Целые числа: знаки <strong>+</strong>, <strong>-</strong> и цифры.
 
 Числа могут быть введены в десятичной, восьмеричной (начинается с нуля) и шестнадцатиричной (начинается с префикса <strong>0x</strong>) формах
 </td>
@@ -461,107 +461,89 @@ int main(void)
 
 <tr>
 <td>2</td>
-<td><strong>%ld</strong></td>
-<td>Длинное целое со знаком: <strong>long</strong></td>
-<td align="center">327492232</td>
+<td><strong>%d</strong>, <strong>%ld</strong></td>
+<td>Целые числа: знаки <strong>+</strong>, <strong>-</strong> и цифры.
+
+Числа могут быть введены только в десятичной форме
+</td>
+<td align="center"><strong>%d</strong> => <strong>int</strong>
+
+<strong>%ld</strong> => <strong>long int</strong>
+</td>
 </tr>
 
 <tr>
 <td>3</td>
-<td><strong>%lld</strong></td>
-<td>Ещё более длинное целое со знаком: <strong>long long</strong></td>
-<td align="center">3275487495332232</td>
+<td><strong>%u</strong>, <strong>%lu</strong>, <strong>%zu</strong></td>
+<td>Целые числа: знаки <strong>+</strong>, <strong>-</strong> и цифры.
+
+Числа могут быть введены только в десятичной форме и <strong>преобразуются</strong> в беззнаковое значение 
+</td>
+<td align="center"><strong>%u</strong> => <strong>unsigned</strong>
+
+<strong>%lu</strong> => <strong>unsigned long</strong>
+
+<strong>%zu</strong> => <strong>size_t</strong>
+</td>
 </tr>
 
 <tr>
 <td>4</td>
-<td><strong>%o</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 8-ной системе исчисления</td>
-<td align="center">725</td>
+<td><strong>%o</strong>, <strong>%lo</strong></td>
+<td>Целые беззнаковые числа в восьмиричной форме: ожидаются только цифры от 0 до 7. Префикс - начальный нуль - указывать не нужно (в отличии от <strong>%i</strong>).
+</td>
+<td align="center"><strong>%o</strong> => <strong>unsigned</strong>
+
+<strong>%lo</strong> => <strong>unsigned long</strong>
+</td>
 </tr>
 
 <tr>
 <td>5</td>
-<td><strong>%lo</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
-<td align="center">26732453</td>
+<td><strong>%x</strong>, <strong>%lx</strong></td>
+<td>Целые беззнаковые числа в шестнадцатиричной форме: ожидаются цифры и английские буквы от 'a' до 'f'. Префикс - <strong>0x</strong> - указывать не нужно
+</td>
+<td align="center"><strong>%x</strong> => <strong>unsigned</strong>
+
+<strong>%lx</strong> => <strong>unsigned long</strong>
+</td>
 </tr>
 
 <tr>
 <td>6</td>
-<td><strong>%llo</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
-<td align="center">327547742232</td>
+<td><strong>%f</strong>, <strong>%lf</strong></td>
+<td>Действительные числа: ожидаются цифры и <strong>точка</strong> в качестве разделителя целой и дробной частей. 
+
+Опционально, значения могут быть введены в, так называемой, научной нотации. Например, число 435.78 записывается как 4.3578e2 (допустимо "e" в верхнем регистре). Такие числа спецификатор тоже понимает
+</td>
+<td align="center"><strong>%f</strong> => <strong>float</strong>
+
+<strong>%lf</strong> => <strong>double</strong>
+</td>
 </tr>
 
 <tr>
 <td>7</td>
-<td><strong>%x</strong>, <strong>%X</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 16-ной системе исчисления. <strong>%x</strong> и <strong>%X</strong> различаются только регистром букв (a,b,c,d,e,f)</td>
-<td align="center">7ac, 13DF</td>
+<td><strong>%Lf</strong></td>
+<td>Действительные числа: ожидаются цифры и <strong>точка</strong> в качестве разделителя целой и дробной частей. 
+
+Расширенный диапазон значений для чисел двойной точности.
+</td>
+<td align="center"><strong>%Lf</strong> => <strong>long double</strong>
+</td>
 </tr>
 
 <tr>
 <td>8</td>
-<td><strong>%lx</strong>, <strong>%lX</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
-<td align="center">245dd</td>
-</tr>
+<td><strong>%f</strong>, <strong>%lf</strong></td>
+<td>Действительные числа: ожидаются цифры и <strong>точка</strong> в качестве разделителя целой и дробной частей. 
 
-<tr>
-<td>9</td>
-<td><strong>%llx</strong>, <strong>%llX</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
-<td align="center">ac327547F</td>
-</tr>
+Опционально, значения могут быть введены в, так называемой, научной нотации. Например, число 435.78 записывается как 4.3578e2 (допустимо "e" в верхнем регистре). Такие числа спецификатор тоже понимает
+</td>
+<td align="center"><strong>%f</strong> => <strong>float</strong>
 
-<tr>
-<td>10</td>
-<td><strong>%f</strong></td>
-<td>Действительное число: <strong>float</strong>, <strong>double</strong></td>
-<td align="center">23145.767632</td>
-</tr>
-
-<tr>
-<td>11</td>
-<td><strong>%Lf</strong></td>
-<td>Действительное число: <strong>long double</strong></td>
-<td align="center">267683145.767577</td>
-</tr>
-
-<tr>
-<td>12</td>
-<td><strong>%e</strong>, <strong>%E</strong></td>
-<td>Действительное число в научной нотации: <strong>float</strong>, <strong>double</strong>. Различаются только регистром буквы <strong>e</strong>, которая используется для обозначения чила <strong>10</strong></td>
-<td align="center">4.577e3, 8.98E-5</td>
-</tr>
-
-<tr>
-<td>13</td>
-<td><strong>%Le</strong>, <strong>%LE</strong></td>
-<td>Действительное число в научной нотации: <strong>long double</strong></td>
-<td align="center">4.232442e450</td>
-</tr>
-
-<tr>
-<td>14</td>
-<td><strong>%p</strong></td>
-<td>Адрес переменной или значение указателя. Как правило, значение для перевода в текст должно быть беззнаковым целым</td>
-<td align="center">c01</td>
-</tr>
-
-<tr>
-<td>15</td>
-<td><strong>%c</strong></td>
-<td>Печать однобайтового символа: <strong>char</strong></td>
-<td align="center">#</td>
-</tr>
-
-<tr>
-<td>16</td>
-<td><strong>%s</strong></td>
-<td>Печать строки из символов: <strong>char*</strong> или <strong>char[]</strong></td>
-<td align="center">Строка, просто строка</td>
+<strong>%lf</strong> => <strong>double</strong>
+</td>
 </tr>
 
 </tbody>
