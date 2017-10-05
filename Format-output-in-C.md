@@ -431,3 +431,139 @@ int main(void)
 4. Похоже на ошибочный ввод - **scanf** анализирует группу символов "123fsfd", но в этом случае функции **достаточно того**, что до букв идёт набор цифр. И здесь в переменную **number** записывается значение **123**, а символы начиная с буквы **f** **снова становятся доступны для анализа(!)** следующим вызовом **scanf**.
 
 5. Аналогичен предыдущему пункту. Здесь первая группа символов является числом с десятичной точкой, но для сохранения в **number** будет выбрано число **678**, все остальные символы будут доступны при последущих вызовах **scanf**(если таковые в программе имеются.
+
+***
+
+Спецификаторы формата у функции **scanf** немного отличаются от **printf**. Наиболее полезные приведены в таблице 3.
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Спецификатор</th>
+<th>Ожидаемые символы</th>
+<th>Ожидаемый тип переменной</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>%i</strong>, <strong>%li</strong></td>
+<td>Целые числа: знаки <strong>+</strong>, <strong>-</strong> цифры.
+
+Числа могут быть введены в десятичной, восьмеричной (начинается с нуля) и шестнадцатиричной (начинается с префикса <strong>0x</strong>) формах
+</td>
+<td align="center"><strong>%i</strong> => <strong>int</strong>
+
+<strong>%li</strong> => <strong>long int</strong>
+</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td><strong>%ld</strong></td>
+<td>Длинное целое со знаком: <strong>long</strong></td>
+<td align="center">327492232</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td><strong>%lld</strong></td>
+<td>Ещё более длинное целое со знаком: <strong>long long</strong></td>
+<td align="center">3275487495332232</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td><strong>%o</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 8-ной системе исчисления</td>
+<td align="center">725</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td><strong>%lo</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td align="center">26732453</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td><strong>%llo</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td align="center">327547742232</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td><strong>%x</strong>, <strong>%X</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 16-ной системе исчисления. <strong>%x</strong> и <strong>%X</strong> различаются только регистром букв (a,b,c,d,e,f)</td>
+<td align="center">7ac, 13DF</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td><strong>%lx</strong>, <strong>%lX</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td align="center">245dd</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td><strong>%llx</strong>, <strong>%llX</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td align="center">ac327547F</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td><strong>%f</strong></td>
+<td>Действительное число: <strong>float</strong>, <strong>double</strong></td>
+<td align="center">23145.767632</td>
+</tr>
+
+<tr>
+<td>11</td>
+<td><strong>%Lf</strong></td>
+<td>Действительное число: <strong>long double</strong></td>
+<td align="center">267683145.767577</td>
+</tr>
+
+<tr>
+<td>12</td>
+<td><strong>%e</strong>, <strong>%E</strong></td>
+<td>Действительное число в научной нотации: <strong>float</strong>, <strong>double</strong>. Различаются только регистром буквы <strong>e</strong>, которая используется для обозначения чила <strong>10</strong></td>
+<td align="center">4.577e3, 8.98E-5</td>
+</tr>
+
+<tr>
+<td>13</td>
+<td><strong>%Le</strong>, <strong>%LE</strong></td>
+<td>Действительное число в научной нотации: <strong>long double</strong></td>
+<td align="center">4.232442e450</td>
+</tr>
+
+<tr>
+<td>14</td>
+<td><strong>%p</strong></td>
+<td>Адрес переменной или значение указателя. Как правило, значение для перевода в текст должно быть беззнаковым целым</td>
+<td align="center">c01</td>
+</tr>
+
+<tr>
+<td>15</td>
+<td><strong>%c</strong></td>
+<td>Печать однобайтового символа: <strong>char</strong></td>
+<td align="center">#</td>
+</tr>
+
+<tr>
+<td>16</td>
+<td><strong>%s</strong></td>
+<td>Печать строки из символов: <strong>char*</strong> или <strong>char[]</strong></td>
+<td align="center">Строка, просто строка</td>
+</tr>
+
+</tbody>
+</table>
+<p align="center">Табл. 3 Основные спецификаторы формата для <strong>scanf</strong>.</p>
