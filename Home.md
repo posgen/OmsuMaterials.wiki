@@ -12,7 +12,9 @@
 
 * [Правила оформления кода программ](https://github.com/posgen/OmsuMaterials/wiki/Sources-stylization) для студентов ОмГУ
 
-* [Как управлять выводом](https://github.com/posgen/OmsuMaterials/wiki/Format-output) значений на экран?
+* [Как управлять выводом](https://github.com/posgen/OmsuMaterials/wiki/Format-output) значений на консоль в C++?
+
+* [А так управлять выводом](https://github.com/posgen/OmsuMaterials/wiki/Format-output-in-C) значений на консоль в C
 
 * Интересующимся указателями и их использованием в C/C++ [следует заглянуть сюда](https://github.com/posgen/OmsuMaterials/wiki/Variables-and-ponters:-basic)
 
@@ -28,7 +30,7 @@
 
 * Справка по [основным математическим функциям](https://github.com/posgen/OmsuMaterials/wiki/Math-library)
 
-* [Приоритет операторов](https://github.com/posgen/OmsuMaterials/wiki/Operators-priority) в C++
+* [Приоритет операторов](https://github.com/posgen/OmsuMaterials/wiki/Operators-priority) в C/C++
 
 * Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/File-input-output)
 
