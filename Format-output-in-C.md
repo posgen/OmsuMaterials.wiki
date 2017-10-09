@@ -342,9 +342,9 @@ int main(void)
 
 Таким образом, функция **printf** представляет собой наиболее универсальный способ создания текста для показа в консоли. Кроме неё, существуют ещё две функции, но они ограничиваются только выводом символьных значений.
 
-### putchar(char symbol)
+### putchar(int symbol)
 
-Печатает значение типа **char** в консоль (незнакомым с данным типом данных следует прочитать комментарии [в одном из базовых примеров](https://github.com/posgen/OmsuMaterials/blob/master/2course/Programming/examples/5_strings/base_strings_characters.c)). Пример использования до обидного прост:
+Печатает значение символа, представленного числовым кодом, в консоль (незнакомым с символьным типом следует прочитать комментарии [в одном из базовых примеров](https://github.com/posgen/OmsuMaterials/blob/master/2course/Programming/examples/5_strings/base_strings_characters.c)). Пример использования до обидного прост:
 ```c
 #include <stdio.h>
 
