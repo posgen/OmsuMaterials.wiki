@@ -41,7 +41,7 @@ _Стоит отметить_, что в примерах выше значен�
 ***
 Все объекты (ака переменные) трёх указанных классов имеют следующие логические методы для проверки своего состояния:
 
-### (1) stream_var.bool is_open();<br/>(2) stream_var.bool bad() const;<br/>(3) bool stream_var.fail() const;<br/>(4) bool stream_var.eof() const;
+### (1) bool stream_var.is_open();<br/>(2) bool stream_var.bad() const;<br/>(3) bool stream_var.fail() const;<br/>(4) bool stream_var.eof() const;
 
 ##### Что делает? 
 
