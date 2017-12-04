@@ -20,7 +20,7 @@
 
 * Базовые сведения по [рекурсии](https://github.com/posgen/OmsuMaterials/wiki/Recursion-and-functions)
 
-* Несколько статей, касающихся объектно-ориентированного программирования для C++:
+* Несколько статей, касающихся объектно-ориентированного программирования в C++:
   * Для разминки, дружественные функции и классы [готовы рассказать о себе](https://github.com/posgen/OmsuMaterials/wiki/OOP:-access-to-class-members)
   * Начинаем разбираться с наследованием: [как унаследовать класс, что передаётся, что остаётся скрытым](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-1)
   * Наследование: [виртуальный метод - что за зверь](https://github.com/posgen/OmsuMaterials/wiki/OOP:-inheritance-part-2)?
