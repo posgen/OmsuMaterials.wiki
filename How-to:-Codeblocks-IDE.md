@@ -14,6 +14,8 @@
 ![codeblocks: файл загрузки](https://github.com/posgen/OmsuMaterials/blob/master/2course/Programming/docs/images/codeblocks/codeblocks_install_win_2.png)
 <p align="center">Рис. 2 Выбор установочного файла</p>
 
+> <b>Актуальную версию среды Codeblocks</b> для Windows также можно [загрузить отсюда](https://yadi.sk/d/f_IKAwcXKB2M7A).
+
 Установка самой среды не должна вызвать проблем, основные шаги проиллюстрированы далее.
 
 ![codeblocks: установка-1](https://github.com/posgen/OmsuMaterials/blob/master/2course/Programming/docs/images/codeblocks/codeblocks_install_win_3.png)
