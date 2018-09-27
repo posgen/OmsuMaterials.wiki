@@ -1,4 +1,4 @@
-### Среды разработки
+### Начало работы: среды разработки
 
 * Установка [среды разработки Codeblocks](https://github.com/posgen/OmsuMaterials/wiki/How-to:-Codeblocks-IDE)
 
@@ -6,7 +6,7 @@
 
 * Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
 
-### Статьи
+### Руководства по некоторым темам C++
 
 * Как напечатать (и ввести) [русский текст в командной строке ОС Windows](https://github.com/posgen/OmsuMaterials/wiki/Rus-letters-win)?
 
