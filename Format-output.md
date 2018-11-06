@@ -401,8 +401,9 @@ int main()
 
     // Демонстрация флага *showpoint*
     double real = 1234.5678;
-    std::cout << "Вот число: " << real << "\n";
-    std::cout << showpoint << "Опять число: " << real << "\n";
+    std::cout << "Вот число: " << std::setw(4) << real << "\n";
+    std::cout << showpoint << "Опять число: " << std::setw(4) 
+              << real << "\n";
     std::cout << noshowpoint; // Отмена флага для последующих операций
                               // печати действительных чисел
 
