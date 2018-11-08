@@ -6,7 +6,7 @@
 
 * Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
 
-* [Вспомогательная библиотека](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers) (**ffhelpers.h**) для начала работы с C++
+* [Вспомогательная библиотека](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers) (**ffhelpers.h**) для потенциального упрощения первых шагов с C++
 
 ### Руководства по некоторым темам C++
 
