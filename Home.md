@@ -1,4 +1,4 @@
-### Начало работы: среды разработки
+### Начало работы
 
 * Установка [среды разработки Codeblocks](https://github.com/posgen/OmsuMaterials/wiki/How-to:-Codeblocks-IDE)
 
