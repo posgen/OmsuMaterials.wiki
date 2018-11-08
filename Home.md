@@ -6,6 +6,8 @@
 
 * Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
 
+* [Вспомогательная библиотека](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers) для начала работы с C++
+
 ### Руководства по некоторым темам C++
 
 * Как напечатать (и ввести) [русский текст в командной строке ОС Windows](https://github.com/posgen/OmsuMaterials/wiki/Rus-letters-win)?
