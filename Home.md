@@ -8,6 +8,8 @@
 
 * [Вспомогательная библиотека](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers) (**ffhelpers.h**) для потенциального упрощения первых шагов с C++
 
+* Как перейти от **ffhelpers.h** к [использованию стандартной библиотеки C++](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers-to-std-library) (рекомендуется тем, кто термина **метод** не опасается)
+
 ### Руководства по некоторым темам C++
 
 * Как напечатать (и ввести) [русский текст в командной строке ОС Windows](https://github.com/posgen/OmsuMaterials/wiki/Rus-letters-win)?
