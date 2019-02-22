@@ -55,7 +55,7 @@ val = ++i1 - *p_i2 + calc_param(score) * i2 / 2;
 </tr>
 <tr>
 <td>
-<strong>arr[]</strong>
+<strong>[]</strong>
 </td>
 <td>
 Индексация
