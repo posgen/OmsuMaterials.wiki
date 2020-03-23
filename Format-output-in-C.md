@@ -89,90 +89,118 @@ int main(void)
 
 <tr>
 <td>4</td>
+<td><strong>%u</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned</strong> в десятичной системе исчисления</td>
+<td align="center">909923</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td><strong>%lu</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong> в десятичной системе исчисления</td>
+<td align="center">1919919191</td>
+</tr>
+
+<tr>
+<td>6</td>
+<td><strong>%llu</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong> в десятичной системе исчисления</td>
+<td align="center">349555999112933</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td><strong>%zu</strong></td>
+<td>Целое беззнаковое число типа <strong>size_t</strong> в десятичной системе исчисления</td>
+<td align="center">349555999112933</td>
+</tr>
+
+<tr>
+<td>8</td>
 <td><strong>%o</strong></td>
 <td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 8-ной системе исчисления</td>
 <td align="center">725</td>
 </tr>
 
 <tr>
-<td>5</td>
+<td>9</td>
 <td><strong>%lo</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong> в 8-ной системе исчисления</td>
 <td align="center">26732453</td>
 </tr>
 
 <tr>
-<td>6</td>
+<td>10</td>
 <td><strong>%llo</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong> в 8-ной системе исчисления</td>
 <td align="center">327547742232</td>
 </tr>
 
 <tr>
-<td>7</td>
+<td>11</td>
 <td><strong>%x</strong>, <strong>%X</strong></td>
 <td>Целое беззнаковое число типа <strong>unsigned</strong>. Выводит значение в 16-ной системе исчисления. <strong>%x</strong> и <strong>%X</strong> различаются только регистром букв (a,b,c,d,e,f)</td>
 <td align="center">7ac, 13DF</td>
 </tr>
 
 <tr>
-<td>8</td>
+<td>12</td>
 <td><strong>%lx</strong>, <strong>%lX</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long</strong> в 16-ной системе исчисления</td>
 <td align="center">245dd</td>
 </tr>
 
 <tr>
-<td>9</td>
+<td>13</td>
 <td><strong>%llx</strong>, <strong>%llX</strong></td>
-<td>Целое беззнаковое число типа <strong>unsigned long long</strong></td>
+<td>Целое беззнаковое число типа <strong>unsigned long long</strong> в 16-ной системе исчисления</td>
 <td align="center">ac327547F</td>
 </tr>
 
 <tr>
-<td>10</td>
+<td>14</td>
 <td><strong>%f</strong></td>
 <td>Действительное число: <strong>float</strong>, <strong>double</strong></td>
 <td align="center">23145.767632</td>
 </tr>
 
 <tr>
-<td>11</td>
+<td>15</td>
 <td><strong>%Lf</strong></td>
 <td>Действительное число: <strong>long double</strong></td>
 <td align="center">267683145.767577</td>
 </tr>
 
 <tr>
-<td>12</td>
+<td>16</td>
 <td><strong>%e</strong>, <strong>%E</strong></td>
 <td>Действительное число в научной нотации: <strong>float</strong>, <strong>double</strong>. Различаются только регистром буквы <strong>e</strong>, которая используется для обозначения чила <strong>10</strong></td>
 <td align="center">4.577e3, 8.98E-5</td>
 </tr>
 
 <tr>
-<td>13</td>
+<td>17</td>
 <td><strong>%Le</strong>, <strong>%LE</strong></td>
 <td>Действительное число в научной нотации: <strong>long double</strong></td>
 <td align="center">4.232442e450</td>
 </tr>
 
 <tr>
-<td>14</td>
+<td>18</td>
 <td><strong>%p</strong></td>
 <td>Адрес переменной или значение указателя. Как правило, значение для перевода в текст должно быть беззнаковым целым</td>
 <td align="center">c01</td>
 </tr>
 
 <tr>
-<td>15</td>
+<td>19</td>
 <td><strong>%c</strong></td>
 <td>Печать однобайтового символа: <strong>char</strong></td>
 <td align="center">#</td>
 </tr>
 
 <tr>
-<td>16</td>
+<td>20</td>
 <td><strong>%s</strong></td>
 <td>Печать строки из символов: <strong>char*</strong> или <strong>char[]</strong></td>
 <td align="center">Строка, просто строка</td>
