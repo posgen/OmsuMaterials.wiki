@@ -39,6 +39,10 @@
     
     [2-е издание](http://www.williamspublishing.com/Books/978-5-6040724-8-6.html)
 
+* [Справочные материалы](https://en.cppreference.com/w/cpp) по C++ и его стандартной библиотеке
+
+    И даже [перевод на русский язык](https://ru.cppreference.com/w/cpp)
+
 ***
 
 Более глубокое изучение различных аспектов C++:
