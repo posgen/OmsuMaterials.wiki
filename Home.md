@@ -1,5 +1,7 @@
 ### Начало работы
 
+* [Рекомендуемая литература](https://github.com/posgen/OmsuMaterials/wiki/Books-references-manuals) по языкам C и C++
+
 * Установка [среды разработки Codeblocks](https://github.com/posgen/OmsuMaterials/wiki/How-to:-Codeblocks-IDE)
 
 * Об руссификации среды Codeblocks [хороший пост в ЖЖ](http://tervel.livejournal.com/6468.html)
