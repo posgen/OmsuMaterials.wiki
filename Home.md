@@ -4,8 +4,6 @@
 
 * Об руссификации среды Codeblocks [хороший пост в ЖЖ](http://tervel.livejournal.com/6468.html)
 
-* Установка [среды разработки Dev-C++](https://github.com/posgen/OmsuMaterials/wiki/How-to:-DevCpp)
-
 * [Вспомогательная библиотека](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers) (**ffhelpers.h**) для потенциального упрощения первых шагов с C++
 
 * Как перейти от **ffhelpers.h** к [использованию стандартной библиотеки C++](https://github.com/posgen/OmsuMaterials/wiki/ffhelpers-to-std-library) (рекомендуется тем, кто термина **метод** не опасается)
