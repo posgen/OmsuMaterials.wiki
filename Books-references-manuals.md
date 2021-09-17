@@ -1,19 +1,19 @@
 # Язык программирования C
 
-1. Стивен Прата **Язык программирования C. Лекции и упражнения**.
+* Стивен Прата **Язык программирования C. Лекции и упражнения**.
 
     [6-е издание](http://www.williamspublishing.com/Books/978-5-907114-14-2.html), 
     [5-е издание](http://www.williamspublishing.com/Books/978-5-8459-0986-2.html)
 
-2. Брайан У. Керниган, Деннис М. Ритчи **Язык программирования C**
+* Брайан У. Керниган, Деннис М. Ритчи **Язык программирования C**
 
     [2-е издание](http://www.williamspublishing.com/Books/978-5-8459-0891-9.html)
 
-3. Jens Gustedt **Modern C**
+* Jens Gustedt **Modern C**
     
     Английский язык, электронная версия [доступна для свободного скачивания](https://modernc.gforge.inria.fr/#org21daccd)
 
-4. Zed A. Shaw **Learn C the hard way**
+* Zed A. Shaw **Learn C the hard way**
 
     Английский язык
 
@@ -21,9 +21,29 @@
 
     ISBN: 9780133124385
 
-5. Свободно распостраняемые руководства по [языку C](https://www.gnu.org/software/gnu-c-manual/) и его [стандратной библиотеке](https://www.gnu.org/software/libc/manual/) от проекта GNU
+* Свободно распостраняемые руководства по [языку C](https://www.gnu.org/software/gnu-c-manual/) и его [стандратной библиотеке](https://www.gnu.org/software/libc/manual/) от проекта GNU
 
     Английский язык. Руководство по стандартной библиотеке ориентированно на ОС семейства Linux
+
+***
+
+### [diphosgen](https://github.com/diphosgen) рекомендует:
+
+* Стефан Кочан **Программирование на языке C**
+
+    [На сайте издательства](http://www.williamspublishing.com/Books/5-8459-1088-9.html)
+
+* Хэзфилд Р., Кирби Л. **Искусство программирования на C**
+
+    2001, ISBN: 966-7393-82-8
+
+* Бен Клеменс **Язык C в XXI веке**
+
+    [На сайте издательства](https://dmkpress.com/catalog/computer/programming/c/978-5-97060-614-8/)
+
+* Диомидис Спинеллис **Анализ программного кода на примере проектов Open Source**
+
+    [На сайте издательства](http://www.williamspublishing.com/Books/5-8459-0604-0.html)
 
 # Язык программирования С++
 
@@ -66,3 +86,16 @@
 * Энтони Уильямс **Параллельное программирование на С++ в действии**
 
     [На сайте издательства](https://dmkpress.com/catalog/computer/programming/c/978-5-94074-448-1/)
+
+***
+
+### [diphosgen](https://github.com/diphosgen) рекомендует:
+
+* Скотт Мейерс **Эффективное использование C++**
+
+    [На сайте издательства](https://dmkpress.com/catalog/computer/programming/c/978-5-94074-304-0/)
+
+* Скотт Мейерс **Наиболее эффективное использование C++**
+
+    [На сайте издательства](https://dmkpress.com/catalog/computer/programming/c/978-5-94074-990-5/)
+
