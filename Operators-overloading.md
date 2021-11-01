@@ -75,7 +75,7 @@ T& T::operator++()
 </td><td>
 
 ```c++
-T& operator++(Type& obj)
+T& operator++(T& obj)
 ```
 
 </td></tr>
@@ -94,7 +94,7 @@ T& T::operator--()
 </td><td>
 
 ```c++
-T& operator--(Type& obj)
+T& operator--(T& obj)
 ```
 
 </td></tr>
@@ -113,7 +113,7 @@ T& T::operator++(int)
 </td><td>
 
 ```c++
-T& operator++(Type& obj, int)
+T& operator++(T& obj, int)
 ```
 
 </td></tr>
@@ -132,7 +132,7 @@ T& T::operator--(int)
 </td><td>
 
 ```c++
-T& operator--(Type& obj, int)
+T& operator--(T& obj, int)
 ```
 
 </td></tr>
@@ -145,6 +145,136 @@ T var1, var2;
 var1++;
 var2 = var1--;
 ```
+
+</td></tr>
+<tr>
+<td>
+
+Сложение
+`+`
+
+</td><td>
+
+```c++
+T T::operator+(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T operator+(const T& lhs, const T2&rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Вычитание
+`-`
+
+</td><td>
+
+```c++
+T T::operator-(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T operator-(const T& lhs, const T2&rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Умножение
+`*`
+
+</td><td>
+
+```c++
+T T::operator*(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T operator*(const T& lhs, const T2&rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Деление
+`/`
+
+</td><td>
+
+```c++
+T T::operator/(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T operator/(const T& lhs, const T2&rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Взятие остатка
+`%`
+
+</td><td>
+
+```c++
+T T::operator%(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T operator%(const T& lhs, const T2&rhs)
+```
+
+</td></tr>
+<tr><td colspan='3'>
+
+Соответствующий второму операнду параметр (**rhs**) может быть любого типа (обозначен как **T2**), в том числе и совпадать с основным типом **T**.
+
+```c++
+T var1;
+double scale = 24.5;
+T var2 = var1 * scale;
+```
+
+</td></tr>
+<tr>
+<td>
+
+Побитовая инверсия
+`~`
+
+</td><td>
+
+```c++
+T T::operator~()
+```
+
+</td><td>
+
+```c++
+T operator~(const T& obj)
+```
+
+</td></tr>
+<tr><td colspan='3'>
+
+Для целочисленных типов данный оператор выполняет операцию побитового инвертирования - значение каждого бита меняется на противоположное. Для собственных типов, особенно в численном моделировании, данный оператор может упростить запись действий для получения "обратного" значения некого числового объекта (если оно, конечно же, математически определено). Для примера, если вы реализовали тип для работы с квадратными матрицами, то в зависимости от потребностей, перегрузку данного оператора можно использовать для получения транспонированной или обратной матрицы.
 
 </td></tr>
 
