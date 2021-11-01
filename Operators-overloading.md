@@ -589,7 +589,8 @@ bool T::operator==(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator==(const T& lhs, const T2& rhs) const
+bool operator==(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
@@ -607,7 +608,8 @@ bool T::operator!=(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator!=(const T& lhs, const T2& rhs) const
+bool operator!=(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
@@ -625,7 +627,8 @@ bool T::operator<(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator<(const T& lhs, const T2& rhs) const
+bool operator<(const T& lhs, 
+               const T2& rhs) const
 ```
 
 </td></tr>
@@ -643,7 +646,8 @@ bool T::operator>(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator>(const T& lhs, const T2& rhs) const
+bool operator>(const T& lhs, 
+               const T2& rhs) const
 ```
 
 </td></tr>
@@ -661,7 +665,8 @@ bool T::operator<=(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator<=(const T& lhs, const T2& rhs) const
+bool operator<=(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
@@ -679,7 +684,8 @@ bool T::operator>=(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator>=(const T& lhs, const T2& rhs) const
+bool operator>=(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
@@ -713,7 +719,8 @@ bool T::operator&&(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator&&(const T& lhs, const T2& rhs) const
+bool operator&&(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
@@ -730,7 +737,8 @@ bool T::operator||(const T2& rhs) const
 </td><td>
 
 ```c++
-bool operator||(const T& lhs, const T2& rhs) const
+bool operator||(const T& lhs, 
+                const T2& rhs) const
 ```
 
 </td></tr>
