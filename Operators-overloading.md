@@ -563,3 +563,185 @@ T& operator>>=(const T& lhs, const T2& rhs)
 
 </tbody>
 </table>
+
+### Операторы сравнения и логические операторы
+
+<table>
+<thead>
+<tr>
+<th>Оператор</th>
+<th>В виде метода</th>
+<th>В виде функции</th>
+</tr>
+</thead>
+<tdoby>
+<tr>
+<td>
+
+Равенство `==`
+
+</td><td>
+
+```c++
+bool T::operator==(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator==(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+
+Неравенство `!=`
+
+</td><td>
+
+```c++
+bool T::operator!=(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator!=(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+
+Меньше `<`
+
+</td><td>
+
+```c++
+bool T::operator<(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator<(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+
+Больше `>`
+
+</td><td>
+
+```c++
+bool T::operator>(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator>(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+
+Меньше или равно `<=`
+
+</td><td>
+
+```c++
+bool T::operator<=(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator<=(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+
+Больше или равно `>=`
+
+</td><td>
+
+```c++
+bool T::operator>=(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator>=(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+Логическое НЕ `!`
+
+</td><td>
+
+```c++
+bool T::operator!() const
+```
+
+</td><td>
+
+```c++
+bool operator!(const T& obj) const
+```
+
+</td></tr>
+<tr>
+<td>
+Логическое И `&&`
+
+</td><td>
+
+```c++
+bool T::operator&&(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator&&(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr>
+<td>
+Логическое ИЛИ `||`
+
+</td><td>
+
+```c++
+bool T::operator||(const T2& rhs) const
+```
+
+</td><td>
+
+```c++
+bool operator||(const T& lhs, const T2& rhs) const
+```
+
+</td></tr>
+<tr><td colspan='3'>
+
+**Предупреждение**. Если требуется использовать собственный тип **T** в контекстах, где требуется логическое знаение, вместо переопределения трёх последних операторов, предпочтительнее определить преобразование к типу **bool** (чуть далее в данное справке). Тогда стандартные логические операторы будут ожидаемо работать без их явной перегрузки.
+
+Иногда есть соблазн использовать унарный оператор `!` для определения какой-нибудь математической операции в собственном типе. Чтобы он уже не логическим был, а возвращал какое-нибудь значение. Общий совет здесь такой: если вы единственный человек, который понимет смысл переопределённого оператора, то перегрузку делать не стоит. Лучше предпочесть отдельный метод с прозрачным именованием. 
+
+</td></tr>
+
+
+</tbody>
+</table>
