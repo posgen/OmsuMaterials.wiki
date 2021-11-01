@@ -45,7 +45,7 @@ Type var3 = operator+(var1);
 <tr>
 <td>
 
-`-`
+Унарный минус `-`
 
 </td><td>
 
