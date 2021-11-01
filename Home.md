@@ -36,5 +36,7 @@
 
 * [Приоритет операторов](https://github.com/posgen/OmsuMaterials/wiki/Operators-priority) в C/C++
 
+* Справка по [перегрузке операторов](https://github.com/posgen/OmsuMaterials/wiki/Operators-overloading) в C++
+
 * Желающие посмотреть справку по основным функциям файлового ввода/вывода в C++ [добро пожаловать сюда](https://github.com/posgen/OmsuMaterials/wiki/File-input-output)
 
