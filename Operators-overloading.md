@@ -375,3 +375,191 @@ T operator>>(const T& lhs, const T2& rhs)
 
 </tbody>
 </table>
+
+### Операторы, выполняющие присвоение
+
+<table>
+<thead>
+<tr>
+<th>Оператор</th>
+<th>В виде метода</th>
+<th>В виде функции</th>
+</tr>
+</thead>
+<tdoby>
+<tr>
+<td>
+
+Присвоение `=`
+
+</td><td>
+
+```c++
+T& T::operator=(const T2& obj)
+```
+
+</td><td>
+
+**Не определяется** через свободную функцию
+
+</td></tr>
+<tr><td colspan='3'>
+
+Оператор присвоения имеет две специальные формы при использовании с объектами того же типа:
+```c++
+// Копирующее присвоение
+T& T::operator=(const T& obj)
+
+// Перемещающее присвоение
+T& T::operator=(T&& obj)
+```
+В остальных случаях на тип **T2** не накладывается никаких ограничений.
+
+</td></tr>
+<tr>
+<td rowspan='10'>
+
+Комбинированные присвоения: <br/> `+=` <br/> `-=` <br/> `*=` <br/> `/=` <br/> `%=` <br/> `&=` <br/> `|=` <br/> `^=` <br/> `<<=` <br/> `>>=` 
+
+</td><td>
+
+```c++
+T& T::operator+=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator+=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator-=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator-=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator*=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator*=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator/=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator/=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator%=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator%=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator&=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator&=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator|=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator|=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator^=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator^=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator<<=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator<<=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+<tr>
+<td>
+
+```c++
+T& T::operator>>=(const T2& rhs)
+```
+
+</td><td>
+
+```c++
+T& operator>>=(const T& lhs, const T2& rhs)
+```
+
+</td></tr>
+
+</tbody>
+</table>
