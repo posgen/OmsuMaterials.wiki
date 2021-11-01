@@ -21,13 +21,13 @@ C++ позволяет для собственных составных типо
 </td><td>
 
 ```c++
-Type Type::operator+() const
+T T::operator+() const
 ```
 
 </td><td>
 
 ```c++
-Type operator+(const Type&)
+T operator+(const Type& obj)
 ```
 
 </td></tr>
@@ -36,9 +36,9 @@ Type operator+(const Type&)
 Применяется к числовым объектам. По аналогии с привычным поведением для _фундаментальных числовых типов_, сам оператор не меняет значение своего операнда, а просто возвращает его копию.
 
 ```c++
-Type var1, var2;
+T var1, var2;
 var2 = +var1;
-Type var3 = operator+(var1);
+T var3 = operator+(var1);
 ```
 
 </td></tr>
@@ -50,13 +50,13 @@ Type var3 = operator+(var1);
 </td><td>
 
 ```c++
-Type Type::operator-() const
+T T::operator-() const
 ```
 
 </td><td>
 
 ```c++
-Type operator-(const Type&)
+T operator-(const Type& obj)
 ```
 
 </td></tr>
@@ -65,34 +65,86 @@ Type operator-(const Type&)
 Применяется к числовым объектам. По аналогии с привычным поведением для _фундаментальных числовых типов_, оператор возвращает противоположное  значение своему операнду. Может быть полезен для таких объектов, как вектора и/или матрицы, для более краткой записи выражения `-1 * my_var`. Поскольку ожидается, что значение операнда не поменяется, то при реализации в виде свободной функции используется _констнтная ссылка_ в списке параметров.
 
 ```c++
-Type var1, var2;
+T var1, var2;
 var2 = -var1;
-Type var3 = operator-(var1);
+T var3 = operator-(var1);
 ```
 
 </td></tr>
-
 <tr>
 <td>
 
-`*`
+Префиксный инкремент
+`++`
 
 </td><td>
 
 ```c++
-Type& operator*() const
+T& T::operator++()
 ```
 
 </td><td>
 
 ```c++
-Type& operator*(const Type&)
+T& operator++(Type& obj)
 ```
 
 </td></tr>
-<tr><td colspan='3'>
+<tr>
+<td>
 
-Применяется к числовым объектам. По аналогии с привычным поведением для _фундаментальных числовых типов_, сам оператор не меняет значение своего операнда, а просто возвращает его копию.
+Префиксный декремент
+`--`
+
+</td><td>
+
+```c++
+T& T::operator--()
+```
+
+</td><td>
+
+```c++
+T& operator--(Type& obj)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Постфиксный инкремент
+`++`
+
+</td><td>
+
+```c++
+T& T::operator++(int)
+```
+
+</td><td>
+
+```c++
+T& operator++(Type& obj, int)
+```
+
+</td></tr>
+<tr>
+<td>
+
+Постфиксный декремент
+`--`
+
+</td><td>
+
+```c++
+T& T::operator--(int)
+```
+
+</td><td>
+
+```c++
+T& operator--(Type& obj, int)
+```
 
 </td></tr>
 
