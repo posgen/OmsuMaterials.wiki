@@ -109,7 +109,7 @@ class Teacher : public Person
 public:
   // Как раньше...
 
-  void about()
+  void about() const
   {
     /*
       Для вывода имени и возраста используем 
@@ -147,7 +147,7 @@ class Teacher : public Person
 public:
   //...
 
-  void about(int num)
+  void about(int num) const
   {
     // без изменений...
   }
@@ -196,7 +196,7 @@ public:
     Добавляем ключевое слово *virtual*
     к методу
   */
-  virtual void about()
+  virtual void about() const
   {
     cout << "[Person] меня звать: " << name
          << "\n         возраст: " << age << " лет\n";    
@@ -211,7 +211,7 @@ class Teacher : public Person
 public:
   // Как раньше...
 
-  virtual void about()
+  virtual void about() const
   {
     /*
       Сделаем ход конём: поскольку
@@ -471,7 +471,7 @@ public:
   /*
     Получить возраст.
   */
-  unsigned get_age()
+  unsigned get_age() const
   {
     return age;
   }
@@ -488,7 +488,7 @@ public:
   /*
     Получить имя человека
   */
-  string get_name()
+  string get_name() const
   {
     return name;
   }
@@ -498,7 +498,7 @@ public:
     Добавляем ключевое слово *virtual*
     к методу
   */
-  virtual void about()
+  virtual void about() const
   {
     cout << "[Person] меня звать: " << name
          << "\n         возраст: " << age << " лет\n";    
@@ -542,7 +542,7 @@ public:
     Метод, внутри которого идёт обращение к полю
     *name* из базового класса
   */
-  void greeting_to_students()
+  void greeting_to_students() const
   {
     // Прямой доступ к name теперь не запрещён
     cout << "Меня зовут " << name
@@ -550,7 +550,7 @@ public:
          << '\n';
   }
 
-  virtual void about()
+  virtual void about() const
   {
     /*
       Сделаем ход конём: поскольку
