@@ -290,7 +290,7 @@ public:
   /*
     Получить возраст.
   */
-  unsigned get_age()
+  unsigned get_age() const
   {
     return age;
   }
@@ -307,7 +307,7 @@ public:
   /*
     Получить имя человека
   */
-  string get_name()
+  string get_name() const
   {
     return name;
   }
@@ -315,7 +315,7 @@ public:
   /*
     Напечатать информацию о себе.
   */
-  void about()
+  void about() const
   {
     cout << "[Person] меня звать: " << name
          << "\n         возраст: " << age << " лет\n";    
@@ -376,7 +376,7 @@ public:
     Метод, внутри которого идёт обращение к полю
     *name* из базового класса
   */
-  void greeting_to_students()
+  void greeting_to_students() const
   {
     // Прямой доступ к name теперь не запрещён
     cout << "Меня зовут " << name
@@ -489,7 +489,7 @@ public:
   /*
     Получить возраст.
   */
-  unsigned get_age()
+  unsigned get_age() const
   {
     return age;
   }
@@ -506,7 +506,7 @@ public:
   /*
     Получить имя человека
   */
-  string get_name()
+  string get_name() const
   {
     return name;
   }
@@ -514,7 +514,7 @@ public:
   /*
     Напечатать информацию о себе.
   */
-  void about()
+  void about() const
   {
     cout << "[Person] меня звать: " << name
          << "\n         возраст: " << age << " лет\n";    
@@ -558,7 +558,7 @@ public:
     Метод, внутри которого идёт обращение к полю
     *name* из базового класса
   */
-  void greeting_to_students()
+  void greeting_to_students() const
   {
     // Прямой доступ к name теперь не запрещён
     cout << "Меня зовут " << name
