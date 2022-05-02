@@ -34,7 +34,7 @@ public:
   /*
     Получить возраст.
   */
-  unsigned get_age()
+  unsigned get_age() const
   {
     return age;
   }
@@ -51,7 +51,7 @@ public:
   /*
     Получить имя человека
   */
-  string get_name()
+  string get_name() const
   {
     return name;
   }
@@ -59,7 +59,7 @@ public:
   /*
     Напечатать информацию о себе.
   */
-  void about()
+  void about() const
   {
     cout << "[Person] меня звать: " << name
          << "\n         возраст: " << age << " лет\n";    
